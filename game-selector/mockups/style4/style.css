@@ -1,0 +1,50 @@
+/* Style 4: Organic Earth */
+body {
+    background: #fdfaf6;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    background: #fff;
+    border-radius: 40px;
+    padding: 50px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.03);
+    text-align: center;
+    border: 1px solid #f0ece2;
+    width: 320px;
+}
+
+h1 {
+    color: #4a4a4a;
+    font-weight: 400;
+    margin-bottom: 40px;
+}
+
+.dropdown {
+    background: #f9f7f2;
+    border-radius: 20px;
+    padding: 15px;
+    margin-bottom: 30px;
+    color: #8e8d8a;
+    font-size: 14px;
+}
+
+.btn {
+    width: 100%;
+    background: #c2b9b0;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b0a59a;
+}

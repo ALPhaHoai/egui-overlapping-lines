@@ -1,0 +1,47 @@
+/* Style 8: Editorial Serif */
+body {
+    background: #fff;
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.selector-card {
+    text-align: center;
+    width: 400px;
+    padding: 60px;
+    border: 1px solid #eee;
+}
+
+h1 {
+    font-size: 32px;
+    font-style: italic;
+    margin-bottom: 50px;
+}
+
+.dropdown {
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-bottom: 1px solid #1a1a1a;
+    padding-bottom: 10px;
+    margin-bottom: 60px;
+    color: #666;
+}
+
+.btn {
+    background: #1a1a1a;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+}

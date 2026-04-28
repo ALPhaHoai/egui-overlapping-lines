@@ -1,0 +1,78 @@
+/* Style 20: Luxe Noir */
+body {
+    background: #0e0e0e;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    background: #161616;
+    border-radius: 4px;
+    padding: 60px;
+    width: 340px;
+    text-align: center;
+    border: 1px solid #1f1f1f;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 300;
+    color: #b79b5c;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+.dropdown {
+    border-top: 1px solid #1f1f1f;
+    border-bottom: 1px solid #1f1f1f;
+    margin-bottom: 40px;
+    padding: 20px 0;
+}
+
+.trigger {
+    font-size: 14px;
+    color: #888;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option {
+    font-size: 13px;
+    color: #444;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option.selected {
+    color: #fff;
+    font-weight: 600;
+    text-shadow: 0 0 10px rgba(183, 155, 92, 0.4);
+}
+
+.dot {
+    display: none;
+}
+
+.btn {
+    width: 100%;
+    background: #b79b5c;
+    color: #000;
+    border: none;
+    padding: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    cursor: pointer;
+    border-radius: 2px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}

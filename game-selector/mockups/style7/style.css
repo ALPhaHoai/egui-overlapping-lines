@@ -1,0 +1,45 @@
+/* Style 7: Bauhaus */
+body {
+    background: #f0f0f0;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    background: #fff;
+    padding: 0;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    background: #005596;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.dropdown {
+    background: #ffde00;
+    padding: 20px;
+    color: #000;
+    font-weight: 700;
+    border-top: 5px solid #000;
+}
+
+.btn {
+    background: #e61e2a;
+    color: #fff;
+    border: none;
+    padding: 20px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}

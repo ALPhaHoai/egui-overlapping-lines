@@ -1,0 +1,62 @@
+/* Style 5: Cyber Mono */
+body {
+    background: #000;
+    font-family: 'IBM Plex Mono', monospace;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    border: 1px solid #333;
+    padding: 30px;
+    width: 300px;
+    color: #fff;
+    position: relative;
+}
+
+.selector-card:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 10px;
+    height: 10px;
+    border-top: 2px solid #fff;
+    border-left: 2px solid #fff;
+}
+
+h1 {
+    font-size: 18px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    color: #888;
+}
+
+.dropdown {
+    border: 1px solid #333;
+    padding: 12px;
+    margin-bottom: 30px;
+    color: #fff;
+    font-size: 12px;
+}
+
+.btn {
+    width: 100%;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.btn:hover {
+    background: #fff;
+    color: #000;
+}

@@ -1,0 +1,73 @@
+/* Style 17: Typographic Brutal */
+body {
+    background: #000;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 100px;
+    margin: 0;
+}
+
+.selector-card {
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    margin-bottom: 60px;
+}
+
+.dropdown {
+    margin-bottom: 80px;
+}
+
+.trigger {
+    font-size: 80px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: -4px;
+    margin-bottom: 20px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.option {
+    font-size: 80px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover,
+.option.selected {
+    color: #fff;
+}
+
+.dot {
+    display: none;
+}
+
+.btn {
+    background: #ff3e00;
+    color: #000;
+    border: none;
+    padding: 25px 60px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}

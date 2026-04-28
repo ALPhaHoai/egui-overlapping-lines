@@ -1,0 +1,88 @@
+/* Style 12: Soft Parchment */
+body {
+    background: #fdfaf6;
+    font-family: 'Lora', serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    width: 340px;
+    padding: 50px;
+    text-align: center;
+    color: #3d3d3d;
+}
+
+h1 {
+    font-size: 28px;
+    font-style: italic;
+    margin-bottom: 40px;
+    font-weight: 400;
+}
+
+.dropdown {
+    font-family: 'Inter', sans-serif;
+    text-align: left;
+    background: #fff;
+    border: 1px solid #e8e4db;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+    margin-bottom: 30px;
+}
+
+.trigger {
+    padding: 15px;
+    border-bottom: 1px solid #f0eee8;
+    color: #8c8c8c;
+    font-size: 14px;
+}
+
+.options {
+    display: block;
+}
+
+.option {
+    padding: 12px 15px;
+    font-size: 13px;
+    color: #a1a1a1;
+    transition: 0.2s;
+    cursor: pointer;
+    border-bottom: 1px solid #f9f8f6;
+}
+
+.option:last-child {
+    border-bottom: none;
+}
+
+.option.selected {
+    color: #3d3d3d;
+    background: #fdfaf6;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+.btn {
+    width: 100%;
+    border: 1px solid #3d3d3d;
+    background: transparent;
+    color: #3d3d3d;
+    padding: 15px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #3d3d3d;
+    color: #fff;
+}

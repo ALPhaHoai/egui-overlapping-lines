@@ -1,0 +1,87 @@
+/* Style 16: Floating Minimalism */
+body {
+    background: #fafafa;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    background: #fff;
+    border-radius: 40px;
+    padding: 48px;
+    width: 320px;
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.04);
+    border: 1px solid #f0f0f0;
+}
+
+h1 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #111;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.dropdown {
+    border-radius: 20px;
+    background: #f7f7f7;
+    margin-bottom: 30px;
+    padding: 8px;
+}
+
+.trigger {
+    padding: 12px 16px;
+    font-weight: 500;
+    color: #111;
+    font-size: 14px;
+}
+
+.options {
+    display: block;
+    margin-top: 5px;
+}
+
+.option {
+    padding: 10px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 2px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.option.selected {
+    background: #fff;
+    color: #111;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+}
+
+.dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.btn {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    padding: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}

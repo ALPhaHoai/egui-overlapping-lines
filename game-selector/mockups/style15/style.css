@@ -1,0 +1,76 @@
+/* Style 15: Modernist Grid */
+body {
+    background: #fff;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    width: 340px;
+    display: grid;
+    grid-template-columns: 1fr;
+    border: 1px solid #000;
+}
+
+h1 {
+    padding: 24px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #000;
+    margin: 0;
+    font-weight: 700;
+}
+
+.dropdown {
+    border-bottom: 1px solid #000;
+}
+
+.trigger {
+    padding: 20px;
+    font-weight: 500;
+    font-size: 14px;
+    background: #f4f4f4;
+    border-bottom: 1px solid #000;
+}
+
+.options {
+    display: block;
+}
+
+.option {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    color: #666;
+    cursor: pointer;
+}
+
+.option:last-child {
+    border-bottom: none;
+}
+
+.option.selected {
+    background: #000;
+    color: #fff;
+}
+
+.dot {
+    display: none;
+}
+
+.btn {
+    padding: 24px;
+    background: #000;
+    color: #fff;
+    border: none;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    cursor: pointer;
+}

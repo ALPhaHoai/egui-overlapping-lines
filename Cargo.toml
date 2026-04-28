@@ -1,0 +1,15 @@
+[package]
+name = "overlapping-lines"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.33.3", features = ["persistence", "glow"] }
+walkers = "0.50.0"
+egui_extras = { version = "0.33.3" }
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+http-cache-reqwest = "0.14"
+log = "0.4"
+env_logger = "0.11"
+serde = { version = "1", features = ["derive"] }

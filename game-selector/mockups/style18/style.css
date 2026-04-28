@@ -1,0 +1,102 @@
+/* Style 18: Quiet Design */
+body {
+    background: #fdfdfd;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    width: 320px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #d1d1d1;
+    margin-bottom: 100px;
+}
+
+.dropdown {
+    margin-bottom: 60px;
+}
+
+.trigger {
+    font-size: 15px;
+    color: #111;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 30px;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.option {
+    font-size: 13px;
+    color: #d1d1d1;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.option:hover,
+.option.selected {
+    color: #111;
+}
+
+.dot {
+    display: none;
+}
+
+.btn {
+    background: transparent;
+    color: #000;
+    border: none;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    border: 1px solid #f0f0f0;
+    padding: 12px 30px;
+    border-radius: 4px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #111;
+    }
+
+    h1 {
+        color: #333;
+    }
+
+    .trigger {
+        color: #eee;
+        border-bottom-color: #222;
+    }
+
+    .option {
+        color: #333;
+    }
+
+    .option:hover,
+    .option.selected {
+        color: #eee;
+    }
+
+    .btn {
+        color: #eee;
+        border-color: #222;
+    }
+}

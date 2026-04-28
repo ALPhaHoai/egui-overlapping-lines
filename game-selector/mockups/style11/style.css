@@ -1,0 +1,73 @@
+/* Style 11: Mono Geometric */
+body {
+    background: #000;
+    font-family: 'Space Grotesk', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.selector-card {
+    border: 1px solid #fff;
+    padding: 40px;
+    width: 320px;
+    color: #fff;
+}
+
+h1 {
+    font-size: 14px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.dropdown {
+    border: 1px solid #333;
+    margin-bottom: 40px;
+}
+
+.trigger {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+    font-size: 13px;
+}
+
+.options {
+    display: block;
+}
+
+.option {
+    padding: 12px 15px;
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    align-items: center;
+}
+
+.option.selected {
+    color: #fff;
+    background: #111;
+}
+
+.dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    background: #fff;
+    color: #000;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
